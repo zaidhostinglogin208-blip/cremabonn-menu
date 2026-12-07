@@ -91,6 +91,13 @@ Supabase without restructuring:
 
 None of these surfaces are exposed publicly today.
 
+## Live site
+
+Deployed on GitHub Pages: **https://zaidhostinglogin208-blip.github.io/**
+
+The Pages build is a static export (`STATIC_EXPORT=1 npm run build` → `out/`),
+published from the `zaidhostinglogin208-blip.github.io` repository.
+
 ## Deploying to Vercel
 
 1. Push this repository to GitHub.
