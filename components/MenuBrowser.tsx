@@ -110,7 +110,7 @@ export default function MenuBrowser({ products, categories }: MenuBrowserProps) 
           </h2>
           <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
             Prices are in Indian Rupees. Availability can vary by outlet and time
-            of day â€” please confirm with our team at the counter.
+            of day — please confirm with our team at the counter.
           </p>
         </div>
       </div>
@@ -132,7 +132,7 @@ export default function MenuBrowser({ products, categories }: MenuBrowserProps) 
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search cakes, cookies, breadsâ€¦"
+                placeholder="Search cakes, cookies, breads…"
                 className="h-11 w-full rounded-full border border-line bg-white/80 pl-10 pr-10 text-sm text-ink placeholder:text-muted/70 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25"
               />
               {query && (
@@ -268,7 +268,7 @@ export default function MenuBrowser({ products, categories }: MenuBrowserProps) 
                     <p className="mt-2 text-[0.92rem] leading-relaxed text-muted">
                       Our coffee, tea, coolers and shakes are prepared fresh at the
                       counter. Please ask our team for today&rsquo;s selection and
-                      pricing â€” this page lists only the bakery counter menu.
+                      pricing — this page lists only the bakery counter menu.
                     </p>
                   </div>
                   <ul className="flex flex-wrap gap-2 sm:max-w-xs sm:justify-end">
