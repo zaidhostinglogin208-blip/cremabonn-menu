@@ -59,6 +59,7 @@ export const metadata: Metadata = {
     apple: "/brand/logo.png",
   },
   robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
 };
 
 export const viewport: Viewport = {
