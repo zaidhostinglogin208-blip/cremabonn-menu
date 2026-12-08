@@ -91,6 +91,7 @@ export default function Footer() {
                 { href: "#outlets", label: "Our outlets" },
                 { href: site.socials.instagram, label: "Instagram", external: true },
                 { href: site.whatsapp, label: "WhatsApp us", external: true },
+                { href: "/admin/", label: "Staff login" },
               ].map((item) =>
                 item.external ? (
                   <li key={item.label}>

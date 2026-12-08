@@ -6,7 +6,11 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://cremabonn.vercel.ap
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/" },
+    rules: {
+      userAgent: "*",
+      allow: "/",
+      disallow: ["/admin", "/admin/"],
+    },
     sitemap: `${baseUrl}/sitemap.xml`,
   };
 }

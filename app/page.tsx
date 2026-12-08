@@ -4,7 +4,6 @@ import MenuNotice from "@/components/MenuNotice";
 import MenuBrowser from "@/components/MenuBrowser";
 import Outlets from "@/components/Outlets";
 import Footer from "@/components/Footer";
-import { categories, products } from "@/data/menu";
 import { site } from "@/data/site";
 
 const structuredData = {
@@ -41,7 +40,7 @@ export default function HomePage() {
         <main>
           <Hero />
           <MenuNotice />
-          <MenuBrowser products={products} categories={categories} />
+          <MenuBrowser />
           <Outlets />
         </main>
         <Footer />
